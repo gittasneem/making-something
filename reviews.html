@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reviews - E-Commerce Store</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>E-Commerce Store</h1>
+
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="reviews.html">Reviews</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <h2>Customer Reviews</h2>
+
+        <p>Manage customer reviews and ratings for your products.</p>
+
+
+        <hr>
+
+
+        <!-- Search Reviews -->
+
+        <section>
+
+            <h3>Search Reviews</h3>
+
+
+            <form>
+
+                <label for="review-search">
+                    Search Review:
+                </label>
+
+                <input
+                    type="text"
+                    id="review-search"
+                    name="review-search"
+                    placeholder="Search by customer or product"
+                >
+
+
+                <button type="submit">
+                    Search
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- Review Filter -->
+
+        <section>
+
+            <label for="review-status">
+                Filter Reviews:
+            </label>
+
+
+            <select
+                id="review-status"
+                name="review-status"
+            >
+
+                <option value="all">
+                    All Reviews
+                </option>
+
+                <option value="published">
+                    Published
+                </option>
+
+                <option value="pending">
+                    Pending
+                </option>
+
+                <option value="rejected">
+                    Rejected
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- Reviews Table -->
+
+        <section>
+
+            <h3>Review List</h3>
+
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Review ID</th>
+
+                        <th>Customer</th>
+
+                        <th>Product</th>
+
+                        <th>Rating</th>
+
+                        <th>Review</th>
+
+                        <th>Date</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <!-- Review 1 -->
+
+                    <tr>
+
+                        <td>R001</td>
+
+                        <td>Rahul Sharma</td>
+
+                        <td>Wireless Headphones</td>
+
+                        <td>★★★★★</td>
+
+                        <td>
+                            Excellent sound quality and comfortable to wear.
+                        </td>
+
+                        <td>08 August 2026</td>
+
+                        <td>Published</td>
+
+                        <td>
+
+                            <button type="button">
+                                Approve
+                            </button>
+
+                            <button type="button">
+                                Reject
+                            </button>
+
+                            <button type="button">
+                                Delete
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Review 2 -->
+
+                    <tr>
+
+                        <td>R002</td>
+
+                        <td>Priya Shah</td>
+
+                        <td>Smart Watch</td>
+
+                        <td>★★★★☆</td>
+
+                        <td>
+                            Good watch with many useful features.
+                        </td>
+
+                        <td>07 August 2026</td>
+
+                        <td>Published</td>
+
+                        <td>
+
+                            <button type="button">
+                                Approve
+                            </button>
+
+                            <button type="button">
+                                Reject
+                            </button>
+
+                            <button type="button">
+                                Delete
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Review 3 -->
+
+                    <tr>
+
+                        <td>R003</td>
+
+                        <td>Amit Patel</td>
+
+                        <td>Running Shoes</td>
+
+                        <td>★★★★★</td>
+
+                        <td>
+                            Very comfortable shoes. Good for running.
+                        </td>
+
+                        <td>06 August 2026</td>
+
+                        <td>Published</td>
+
+                        <td>
+
+                            <button type="button">
+                                Approve
+                            </button>
+
+                            <button type="button">
+                                Reject
+                            </button>
+
+                            <button type="button">
+                                Delete
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Review 4 -->
+
+                    <tr>
+
+                        <td>R004</td>
+
+                        <td>Neha Khan</td>
+
+                        <td>Backpack</td>
+
+                        <td>★★★☆☆</td>
+
+                        <td>
+                            The product is good but the material could be better.
+                        </td>
+
+                        <td>05 August 2026</td>
+
+                        <td>Pending</td>
+
+                        <td>
+
+                            <button type="button">
+                                Approve
+                            </button>
+
+                            <button type="button">
+                                Reject
+                            </button>
+
+                            <button type="button">
+                                Delete
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Review 5 -->
+
+                    <tr>
+
+                        <td>R005</td>
+
+                        <td>Arjun Mehta</td>
+
+                        <td>Bluetooth Speaker</td>
+
+                        <td>★★★★☆</td>
+
+                        <td>
+                            Good sound and decent battery backup.
+                        </td>
+
+                        <td>04 August 2026</td>
+
+                        <td>Published</td>
+
+                        <td>
+
+                            <button type="button">
+                                Approve
+                            </button>
+
+                            <button type="button">
+                                Reject
+                            </button>
+
+                            <button type="button">
+                                Delete
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- Review Statistics -->
+
+        <section>
+
+            <h3>Review Statistics</h3>
+
+
+            <ul>
+
+                <li>
+                    Total Reviews: 125
+                </li>
+
+                <li>
+                    Published Reviews: 110
+                </li>
+
+                <li>
+                    Pending Reviews: 10
+                </li>
+
+                <li>
+                    Rejected Reviews: 5
+                </li>
+
+                <li>
+                    Average Rating: 4.3 / 5
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- Back to Dashboard -->
+
+        <section>
+
+            <a href="dashboard.html">
+                Back to Dashboard
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

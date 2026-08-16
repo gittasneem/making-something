@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Details - E-Commerce Store</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>E-Commerce Store</h1>
+
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <h2>Customer Details</h2>
+
+        <p>View complete information about this customer.</p>
+
+
+        <hr>
+
+
+
+        <!-- Customer Profile -->
+
+        <section>
+
+            <h3>Customer Profile</h3>
+
+
+            <p>
+                <strong>Customer ID:</strong>
+                C001
+            </p>
+
+
+            <p>
+                <strong>Name:</strong>
+                Rahul Sharma
+            </p>
+
+
+            <p>
+                <strong>Email:</strong>
+                rahul@example.com
+            </p>
+
+
+            <p>
+                <strong>Phone:</strong>
+                9876543210
+            </p>
+
+
+            <p>
+                <strong>Date Joined:</strong>
+                15 January 2026
+            </p>
+
+
+            <p>
+                <strong>Account Status:</strong>
+                Active
+            </p>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Customer Address -->
+
+        <section>
+
+            <h3>Address</h3>
+
+
+            <address>
+
+                Rahul Sharma<br>
+
+                25 MG Road<br>
+
+                Andheri West<br>
+
+                Mumbai, Maharashtra<br>
+
+                400058<br>
+
+                India
+
+            </address>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Customer Statistics -->
+
+        <section>
+
+            <h3>Customer Statistics</h3>
+
+
+            <ul>
+
+                <li>
+                    Total Orders: 12
+                </li>
+
+                <li>
+                    Completed Orders: 10
+                </li>
+
+                <li>
+                    Pending Orders: 1
+                </li>
+
+                <li>
+                    Cancelled Orders: 1
+                </li>
+
+                <li>
+                    Total Spent: ₹28,500
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Order History -->
+
+        <section>
+
+            <h3>Order History</h3>
+
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Order ID</th>
+
+                        <th>Order Date</th>
+
+                        <th>Product</th>
+
+                        <th>Amount</th>
+
+                        <th>Payment</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <!-- Order 1 -->
+
+                    <tr>
+
+                        <td>#1001</td>
+
+                        <td>08 August 2026</td>
+
+                        <td>Wireless Headphones</td>
+
+                        <td>₹2,499</td>
+
+                        <td>Paid</td>
+
+                        <td>Delivered</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View Order
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                    <!-- Order 2 -->
+
+                    <tr>
+
+                        <td>#0985</td>
+
+                        <td>25 July 2026</td>
+
+                        <td>Smart Watch</td>
+
+                        <td>₹3,999</td>
+
+                        <td>Paid</td>
+
+                        <td>Delivered</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View Order
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                    <!-- Order 3 -->
+
+                    <tr>
+
+                        <td>#0962</td>
+
+                        <td>12 July 2026</td>
+
+                        <td>Running Shoes</td>
+
+                        <td>₹2,199</td>
+
+                        <td>Paid</td>
+
+                        <td>Delivered</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View Order
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                    <!-- Order 4 -->
+
+                    <tr>
+
+                        <td>#0945</td>
+
+                        <td>30 June 2026</td>
+
+                        <td>Backpack</td>
+
+                        <td>₹1,299</td>
+
+                        <td>Paid</td>
+
+                        <td>Delivered</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View Order
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Customer Notes -->
+
+        <section>
+
+            <h3>Customer Notes</h3>
+
+
+            <form>
+
+                <label for="customer-notes">
+                    Add a note about this customer:
+                </label>
+
+                <br>
+
+
+                <textarea
+                    id="customer-notes"
+                    name="customer-notes"
+                    rows="5"
+                    cols="50"
+                    placeholder="Enter customer notes"
+                ></textarea>
+
+
+                <br><br>
+
+
+                <button type="submit">
+                    Save Note
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Account Actions -->
+
+        <section>
+
+            <h3>Account Actions</h3>
+
+
+            <button type="button">
+                Edit Customer
+            </button>
+
+
+            <button type="button">
+                Deactivate Account
+            </button>
+
+
+            <button type="button">
+                Delete Customer
+            </button>
+
+        </section>
+
+
+        <br>
+
+
+
+        <!-- Navigation -->
+
+        <section>
+
+            <a href="customers.html">
+                Back to Customers
+            </a>
+
+            &nbsp;&nbsp;
+
+            <a href="dashboard.html">
+                Back to Dashboard
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <title>Add Product - E-Commerce Store</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+   <header>
+
+    <div class="header-container">
+
+        <h1 class="logo">
+            E-Commerce Store
+        </h1>
+
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="orders.html">
+                Orders
+            </a>
+
+            <a href="customers.html">
+                Customers
+            </a>
+
+            <a href="settings.html">
+                Settings
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+    <!-- Main Content -->
+
+    <main>
+
+    <div class="dashboard-layout">
+
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>Admin Panel</h2>
+
+            <ul>
+
+                <li>
+                    <a href="dashboard.html">
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html" class="active">
+                        Products
+                    </a>
+                </li>
+
+                <li>
+                    <a href="orders.html">
+                        Orders
+                    </a>
+                </li>
+
+                <li>
+                    <a href="customers.html">
+                        Customers
+                    </a>
+                </li>
+
+                <li>
+                    <a href="categories.html">
+                        Categories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reviews.html">
+                        Reviews
+                    </a>
+                </li>
+
+                <li>
+                    <a href="settings.html">
+                        Settings
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+
+
+        <!-- Add Product Content -->
+
+        <div class="dashboard-content">
+
+
+            <!-- Page Header -->
+
+            <div class="page-header">
+
+                <div>
+
+                    <h2>Add Product</h2>
+
+                    <p>
+                        Add a new product to your store.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Product Form -->
+
+            <form class="product-form">
+
+
+                <!-- Product Name -->
+
+                <div class="form-group">
+
+                    <label for="product-name">
+                        Product Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="product-name"
+                        name="product-name"
+                        placeholder="Enter product name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Category and Price -->
+
+                <div class="form-row">
+
+
+                    <div class="form-group">
+
+                        <label for="category">
+                            Category
+                        </label>
+
+                        <select
+                            id="category"
+                            name="category"
+                        >
+
+                            <option value="">
+                                Select Category
+                            </option>
+
+                            <option value="electronics">
+                                Electronics
+                            </option>
+
+                            <option value="fashion">
+                                Fashion
+                            </option>
+
+                            <option value="accessories">
+                                Accessories
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="price">
+                            Price
+                        </label>
+
+                        <input
+                            type="number"
+                            id="price"
+                            name="price"
+                            placeholder="Enter price"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Stock -->
+
+                <div class="form-group">
+
+                    <label for="stock">
+                        Stock Quantity
+                    </label>
+
+                    <input
+                        type="number"
+                        id="stock"
+                        name="stock"
+                        placeholder="Enter stock quantity"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Description -->
+
+                <div class="form-group">
+
+                    <label for="description">
+                        Product Description
+                    </label>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="6"
+                        placeholder="Enter product description"
+                    ></textarea>
+
+                </div>
+
+
+
+                <!-- Product Image -->
+
+                <div class="form-group">
+
+                    <label for="product-image">
+                        Product Image
+                    </label>
+
+                    <input
+                        type="file"
+                        id="product-image"
+                        name="product-image"
+                        accept="image/*"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Buttons -->
+
+                <div class="form-actions">
+
+                    <a
+                        href="products.html"
+                        class="btn btn-secondary"
+                    >
+                        Cancel
+                    </a>
+
+                    <button
+                        type="submit"
+                        class="btn"
+                    >
+                        Add Product
+                    </button>
+
+                </div>
+
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+</main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

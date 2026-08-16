@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings - E-Commerce Store</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>E-Commerce Store</h1>
+
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="reviews.html">Reviews</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <h2>Settings</h2>
+
+        <p>Manage your store settings.</p>
+
+
+        <hr>
+
+
+
+        <!-- Store Information -->
+
+        <section>
+
+            <h3>Store Information</h3>
+
+
+            <form>
+
+
+                <div>
+
+                    <label for="store-name">
+                        Store Name:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="store-name"
+                        name="store-name"
+                        value="E-Commerce Store"
+                        required
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="store-email">
+                        Store Email:
+                    </label>
+
+                    <input
+                        type="email"
+                        id="store-email"
+                        name="store-email"
+                        value="info@example.com"
+                        required
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="store-phone">
+                        Store Phone:
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="store-phone"
+                        name="store-phone"
+                        value="9876543210"
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="store-address">
+                        Store Address:
+                    </label>
+
+                    <br>
+
+                    <textarea
+                        id="store-address"
+                        name="store-address"
+                        rows="4"
+                        cols="50"
+                    >Mumbai, Maharashtra, India</textarea>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Currency and Regional Settings -->
+
+        <section>
+
+            <h3>Currency & Regional Settings</h3>
+
+
+            <form>
+
+
+                <div>
+
+                    <label for="currency">
+                        Currency:
+                    </label>
+
+
+                    <select
+                        id="currency"
+                        name="currency"
+                    >
+
+                        <option value="inr" selected>
+                            Indian Rupee (₹)
+                        </option>
+
+                        <option value="usd">
+                            US Dollar ($)
+                        </option>
+
+                        <option value="eur">
+                            Euro (€)
+                        </option>
+
+                        <option value="gbp">
+                            British Pound (£)
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="timezone">
+                        Time Zone:
+                    </label>
+
+
+                    <select
+                        id="timezone"
+                        name="timezone"
+                    >
+
+                        <option value="india" selected>
+                            India Standard Time (IST)
+                        </option>
+
+                        <option value="utc">
+                            UTC
+                        </option>
+
+                        <option value="est">
+                            Eastern Time
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Shipping Settings -->
+
+        <section>
+
+            <h3>Shipping Settings</h3>
+
+
+            <form>
+
+
+                <div>
+
+                    <label for="shipping-charge">
+                        Standard Shipping Charge:
+                    </label>
+
+
+                    <input
+                        type="number"
+                        id="shipping-charge"
+                        name="shipping-charge"
+                        value="100"
+                        min="0"
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="free-shipping">
+                        Free Shipping Above:
+                    </label>
+
+
+                    <input
+                        type="number"
+                        id="free-shipping"
+                        name="free-shipping"
+                        value="1000"
+                        min="0"
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <input
+                        type="checkbox"
+                        id="free-shipping-enabled"
+                        name="free-shipping-enabled"
+                        checked
+                    >
+
+
+                    <label for="free-shipping-enabled">
+                        Enable Free Shipping
+                    </label>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Order Settings -->
+
+        <section>
+
+            <h3>Order Settings</h3>
+
+
+            <form>
+
+
+                <div>
+
+                    <input
+                        type="checkbox"
+                        id="order-confirmation"
+                        name="order-confirmation"
+                        checked
+                    >
+
+
+                    <label for="order-confirmation">
+                        Automatically send order confirmation email
+                    </label>
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <input
+                        type="checkbox"
+                        id="low-stock"
+                        name="low-stock"
+                        checked
+                    >
+
+
+                    <label for="low-stock">
+                        Notify when product stock is low
+                    </label>
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="low-stock-limit">
+                        Low Stock Warning Limit:
+                    </label>
+
+
+                    <input
+                        type="number"
+                        id="low-stock-limit"
+                        name="low-stock-limit"
+                        value="10"
+                        min="0"
+                    >
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Notification Settings -->
+
+        <section>
+
+            <h3>Notification Settings</h3>
+
+
+            <form>
+
+
+                <div>
+
+                    <input
+                        type="checkbox"
+                        id="new-order-notification"
+                        name="new-order-notification"
+                        checked
+                    >
+
+
+                    <label for="new-order-notification">
+                        New order notifications
+                    </label>
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <input
+                        type="checkbox"
+                        id="customer-notification"
+                        name="customer-notification"
+                        checked
+                    >
+
+
+                    <label for="customer-notification">
+                        New customer notifications
+                    </label>
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <input
+                        type="checkbox"
+                        id="review-notification"
+                        name="review-notification"
+                        checked
+                    >
+
+
+                    <label for="review-notification">
+                        New review notifications
+                    </label>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Admin Account -->
+
+        <section>
+
+            <h3>Admin Account</h3>
+
+
+            <form>
+
+
+                <div>
+
+                    <label for="admin-name">
+                        Admin Name:
+                    </label>
+
+
+                    <input
+                        type="text"
+                        id="admin-name"
+                        name="admin-name"
+                        value="Admin"
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="admin-email">
+                        Admin Email:
+                    </label>
+
+
+                    <input
+                        type="email"
+                        id="admin-email"
+                        name="admin-email"
+                        value="admin@example.com"
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="password">
+                        New Password:
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter new password"
+                    >
+
+                </div>
+
+
+                <br>
+
+
+                <div>
+
+                    <label for="confirm-password">
+                        Confirm Password:
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        placeholder="Confirm new password"
+                    >
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+
+        <!-- Save Settings -->
+
+        <section>
+
+            <button type="submit">
+                Save Settings
+            </button>
+
+
+            <button type="reset">
+                Reset
+            </button>
+
+        </section>
+
+
+        <br>
+
+
+
+        <!-- Back to Dashboard -->
+
+        <section>
+
+            <a href="dashboard.html">
+                Back to Dashboard
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

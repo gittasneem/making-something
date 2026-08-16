@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+    <div class="header-container">
+
+        <h1 class="logo">
+            E-Commerce Store
+        </h1>
+
+        <nav class="main-nav">
+
+            <a href="dashboard.html" class="active">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="reviews.html">Reviews</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+    <!-- Main Dashboard -->
+    <main>
+
+    <div class="dashboard-layout">
+
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>Admin Panel</h2>
+
+            <ul>
+
+                <li>
+                    <a href="dashboard.html">Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="products.html">Products</a>
+                </li>
+
+                <li>
+                    <a href="orders.html">Orders</a>
+                </li>
+
+                <li>
+                    <a href="customers.html">Customers</a>
+                </li>
+
+                <li>
+                    <a href="categories.html">Categories</a>
+                </li>
+
+                <li>
+                    <a href="reviews.html">Reviews</a>
+                </li>
+
+                <li>
+                    <a href="settings.html">Settings</a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+
+
+        <!-- Dashboard Content -->
+
+        <div class="dashboard-content">
+
+            <h2>Dashboard</h2>
+
+            <p>
+                Welcome to your e-commerce admin dashboard.
+            </p>
+
+
+            <!-- Statistics -->
+
+            <section class="statistics">
+
+
+    <!-- Total Sales -->
+
+    <article class="stat-card">
+
+        <div class="stat-icon">
+            ₹
+        </div>
+
+        <div class="stat-info">
+
+            <h3>Total Sales</h3>
+
+            <p>₹1,25,000</p>
+
+            <span class="stat-change positive">
+                +12.5% from last month
+            </span>
+
+        </div>
+
+    </article>
+
+    
+
+
+    <!-- Total Orders -->
+
+    <article class="stat-card">
+
+        <div class="stat-icon">
+            🛒
+        </div>
+
+        <div class="stat-info">
+
+            <h3>Total Orders</h3>
+
+            <p>250</p>
+
+            <span class="stat-change positive">
+                +8.2% from last month
+            </span>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- Customers -->
+
+    <article class="stat-card">
+
+        <div class="stat-icon">
+            👤
+        </div>
+
+        <div class="stat-info">
+
+            <h3>Total Customers</h3>
+
+            <p>180</p>
+
+            <span class="stat-change positive">
+                +5.4% from last month
+            </span>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- Products -->
+
+    <article class="stat-card">
+
+        <div class="stat-icon">
+            📦
+        </div>
+
+        <div class="stat-info">
+
+            <h3>Total Products</h3>
+
+            <p>75</p>
+
+            <span class="stat-change negative">
+                -2.1% from last month
+            </span>
+
+        </div>
+
+    </article>
+
+
+</section>
+
+<!-- Sales Overview -->
+
+<section class="sales-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h3>Sales Overview</h3>
+
+            <p>Monthly sales performance</p>
+
+        </div>
+
+
+        <select class="sales-filter">
+
+            <option value="6-months">
+                Last 6 Months
+            </option>
+
+            <option value="12-months">
+                Last 12 Months
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div class="sales-summary">
+
+        <span>Total Sales</span>
+
+        <strong>₹1,25,000</strong>
+
+    </div>
+
+
+    <!-- Simple Bar Chart -->
+
+    <div class="chart">
+
+        <div class="chart-bar-container">
+
+            <div
+                class="chart-bar"
+                style="height: 45%;"
+            ></div>
+
+            <span>Jan</span>
+
+        </div>
+
+
+        <div class="chart-bar-container">
+
+            <div
+                class="chart-bar"
+                style="height: 60%;"
+            ></div>
+
+            <span>Feb</span>
+
+        </div>
+
+
+        <div class="chart-bar-container">
+
+            <div
+                class="chart-bar"
+                style="height: 50%;"
+            ></div>
+
+            <span>Mar</span>
+
+        </div>
+
+
+        <div class="chart-bar-container">
+
+            <div
+                class="chart-bar"
+                style="height: 75%;"
+            ></div>
+
+            <span>Apr</span>
+
+        </div>
+
+
+        <div class="chart-bar-container">
+
+            <div
+                class="chart-bar"
+                style="height: 65%;"
+            ></div>
+
+            <span>May</span>
+
+        </div>
+
+
+        <div class="chart-bar-container">
+
+            <div
+                class="chart-bar"
+                style="height: 90%;"
+            ></div>
+
+            <span>Jun</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+            <!-- Dashboard Bottom Section -->
+
+<div class="dashboard-bottom">
+
+
+    <!-- Recent Orders -->
+
+    <section class="dashboard-box">
+
+        <h3>Recent Orders</h3>
+
+        <table class="orders-table">
+
+            <thead>
+
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+
+                    <td>#1001</td>
+
+                    <td>Rahul Sharma</td>
+
+                    <td>₹4,836</td>
+
+                    <td>
+                        <span class="status delivered">
+                            Delivered
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>#1002</td>
+
+                    <td>Priya Shah</td>
+
+                    <td>₹2,500</td>
+
+                    <td>
+                        <span class="status processing">
+                            Processing
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>#1003</td>
+
+                    <td>Amit Patel</td>
+
+                    <td>₹1,999</td>
+
+                    <td>
+                        <span class="status shipped">
+                            Shipped
+                        </span>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+
+    <!-- Top Products -->
+
+<section class="dashboard-box">
+
+    <h3>Top Products</h3>
+
+
+    <div class="product-item">
+
+        <div class="product-info">
+
+            <img
+                src="images/headphones.jpg"
+                alt="Wireless Headphones"
+            >
+
+            <div>
+
+                <strong>Wireless Headphones</strong>
+
+                <p>125 sold</p>
+
+            </div>
+
+        </div>
+
+        <strong>₹2,499</strong>
+
+    </div>
+
+
+    <div class="product-item">
+
+        <div class="product-info">
+
+            <img
+                src="images/smartwatch.jpg"
+                alt="Smart Watch"
+            >
+
+            <div>
+
+                <strong>Smart Watch</strong>
+
+                <p>98 sold</p>
+
+            </div>
+
+        </div>
+
+        <strong>₹3,999</strong>
+
+    </div>
+
+
+    <div class="product-item">
+
+        <div class="product-info">
+
+            <img
+                src="images/shoes.jpg"
+                alt="Running Shoes"
+            >
+
+            <div>
+
+                <strong>Running Shoes</strong>
+
+                <p>85 sold</p>
+
+            </div>
+
+        </div>
+
+        <strong>₹2,199</strong>
+
+    </div>
+
+
+    <div class="product-item">
+
+        <div class="product-info">
+
+            <img
+                src="images/speaker.jpg"
+                alt="Bluetooth Speaker"
+            >
+
+            <div>
+
+                <strong>Bluetooth Speaker</strong>
+
+                <p>72 sold</p>
+
+            </div>
+
+        </div>
+
+        <strong>₹1,799</strong>
+
+    </div>
+
+</section>
+
+</div>
+
+
+</main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 E-Commerce Store. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

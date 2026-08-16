@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Details - E-Commerce Store</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>E-Commerce Store</h1>
+
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <h2>Order Details</h2>
+
+        <p>View complete information about this order.</p>
+
+
+        <hr>
+
+
+        <!-- Order Information -->
+
+        <section>
+
+            <h3>Order Information</h3>
+
+            <p>
+                <strong>Order ID:</strong> #1001
+            </p>
+
+            <p>
+                <strong>Order Date:</strong> 08 August 2026
+            </p>
+
+            <p>
+                <strong>Order Status:</strong> Delivered
+            </p>
+
+            <p>
+                <strong>Payment Status:</strong> Paid
+            </p>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- Customer Information -->
+
+        <section>
+
+            <h3>Customer Information</h3>
+
+            <p>
+                <strong>Name:</strong> Rahul Sharma
+            </p>
+
+            <p>
+                <strong>Email:</strong> rahul@example.com
+            </p>
+
+            <p>
+                <strong>Phone:</strong> 9876543210
+            </p>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- Shipping Address -->
+
+        <section>
+
+            <h3>Shipping Address</h3>
+
+            <address>
+
+                Rahul Sharma<br>
+
+                25 MG Road<br>
+
+                Andheri West<br>
+
+                Mumbai, Maharashtra<br>
+
+                400058<br>
+
+                India
+
+            </address>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- Ordered Products -->
+
+        <section>
+
+            <h3>Ordered Products</h3>
+
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Product</th>
+
+                        <th>Price</th>
+
+                        <th>Quantity</th>
+
+                        <th>Total</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Wireless Headphones</td>
+
+                        <td>₹2,499</td>
+
+                        <td>1</td>
+
+                        <td>₹2,499</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>Bluetooth Speaker</td>
+
+                        <td>₹1,799</td>
+
+                        <td>1</td>
+
+                        <td>₹1,799</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- Price Summary -->
+
+        <section>
+
+            <h3>Price Summary</h3>
+
+
+            <table border="1">
+
+                <tbody>
+
+                    <tr>
+
+                        <th>Subtotal</th>
+
+                        <td>₹4,298</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <th>Discount</th>
+
+                        <td>₹300</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <th>Shipping</th>
+
+                        <td>₹100</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <th>Tax</th>
+
+                        <td>₹738</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <th>Grand Total</th>
+
+                        <td>₹4,836</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- Payment Information -->
+
+        <section>
+
+            <h3>Payment Information</h3>
+
+            <p>
+                <strong>Payment Method:</strong>
+                Credit Card
+            </p>
+
+            <p>
+                <strong>Payment ID:</strong>
+                PAY1001
+            </p>
+
+            <p>
+                <strong>Payment Status:</strong>
+                Paid
+            </p>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- Order Status -->
+
+        <section>
+
+            <h3>Update Order Status</h3>
+
+
+            <form>
+
+                <label for="order-status">
+                    Order Status:
+                </label>
+
+
+                <select
+                    id="order-status"
+                    name="order-status"
+                >
+
+                    <option value="pending">
+                        Pending
+                    </option>
+
+                    <option value="processing">
+                        Processing
+                    </option>
+
+                    <option value="shipped">
+                        Shipped
+                    </option>
+
+                    <option value="delivered" selected>
+                        Delivered
+                    </option>
+
+                    <option value="cancelled">
+                        Cancelled
+                    </option>
+
+                </select>
+
+
+                <button type="submit">
+                    Update Status
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- Navigation Buttons -->
+
+        <section>
+
+            <a href="orders.html">
+                Back to Orders
+            </a>
+
+            &nbsp;&nbsp;
+
+            <a href="dashboard.html">
+                Back to Dashboard
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Products - E-Commerce Store</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+       <header>
+
+    <div class="header-container">
+
+        <h1 class="logo">
+            E-Commerce Store
+        </h1>
+
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="orders.html">
+                Orders
+            </a>
+
+            <a href="customers.html">
+                Customers
+            </a>
+
+            <a href="settings.html">
+                Settings
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+    <!-- Main Content -->
+
+    <main>
+
+    <div class="dashboard-layout">
+
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>Admin Panel</h2>
+
+            <ul>
+
+                <li>
+                    <a href="dashboard.html">
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html" class="active">
+                        Products
+                    </a>
+                </li>
+
+                <li>
+                    <a href="orders.html">
+                        Orders
+                    </a>
+                </li>
+
+                <li>
+                    <a href="customers.html">
+                        Customers
+                    </a>
+                </li>
+
+                <li>
+                    <a href="categories.html">
+                        Categories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reviews.html">
+                        Reviews
+                    </a>
+                </li>
+
+                <li>
+                    <a href="settings.html">
+                        Settings
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+
+
+        <!-- Products Content -->
+
+        <div class="dashboard-content">
+
+
+            <!-- Page Header -->
+
+            <div class="page-header">
+
+                <div>
+
+                    <h2>Products</h2>
+
+                    <p>
+                        Manage your store products.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="add-product.html"
+                    class="btn"
+                >
+                    + Add Product
+                </a>
+
+            </div>
+
+
+
+            <!-- Search and Filter -->
+
+            <section class="product-controls">
+
+                <input
+                    type="text"
+                    placeholder="Search products..."
+                    class="search-input"
+                >
+
+
+                <select class="category-filter">
+
+                    <option value="">
+                        All Categories
+                    </option>
+
+                    <option value="electronics">
+                        Electronics
+                    </option>
+
+                    <option value="fashion">
+                        Fashion
+                    </option>
+
+                    <option value="accessories">
+                        Accessories
+                    </option>
+
+                </select>
+
+            </section>
+
+
+
+            <!-- Product Table -->
+
+            <section>
+
+                <h3>Product List</h3>
+
+
+                <table class="products-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Image</th>
+
+                            <th>Product</th>
+
+                            <th>Category</th>
+
+                            <th>Price</th>
+
+                            <th>Stock</th>
+
+                            <th>Status</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <!-- Product 1 -->
+
+                        <tr>
+
+                            <td>
+
+                                <img
+                                    src="images/headphones.jpg"
+                                    alt="Wireless Headphones"
+                                    class="table-product-image"
+                                >
+
+                            </td>
+
+
+                            <td>
+
+                                <strong>
+                                    Wireless Headphones
+                                </strong>
+
+                            </td>
+
+
+                            <td>
+                                Electronics
+                            </td>
+
+
+                            <td>
+                                ₹2,499
+                            </td>
+
+
+                            <td>
+                                25
+                            </td>
+
+
+                            <td>
+
+                                <span class="product-status in-stock">
+                                    In Stock
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a
+                                    href="edit-product.html"
+                                    class="btn btn-small"
+                                >
+                                    Edit
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- Product 2 -->
+
+                        <tr>
+
+                            <td>
+
+                                <img
+                                    src="images/smartwatch.jpg"
+                                    alt="Smart Watch"
+                                    class="table-product-image"
+                                >
+
+                            </td>
+
+
+                            <td>
+
+                                <strong>
+                                    Smart Watch
+                                </strong>
+
+                            </td>
+
+
+                            <td>
+                                Electronics
+                            </td>
+
+
+                            <td>
+                                ₹3,999
+                            </td>
+
+
+                            <td>
+                                12
+                            </td>
+
+
+                            <td>
+
+                                <span class="product-status low-stock">
+                                    Low Stock
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a
+                                    href="edit-product.html"
+                                    class="btn btn-small"
+                                >
+                                    Edit
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- Product 3 -->
+
+                        <tr>
+
+                            <td>
+
+                                <img
+                                    src="images/shoes.jpg"
+                                    alt="Running Shoes"
+                                    class="table-product-image"
+                                >
+
+                            </td>
+
+
+                            <td>
+
+                                <strong>
+                                    Running Shoes
+                                </strong>
+
+                            </td>
+
+
+                            <td>
+                                Fashion
+                            </td>
+
+
+                            <td>
+                                ₹2,199
+                            </td>
+
+
+                            <td>
+                                30
+                            </td>
+
+
+                            <td>
+
+                                <span class="product-status in-stock">
+                                    In Stock
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a
+                                    href="edit-product.html"
+                                    class="btn btn-small"
+                                >
+                                    Edit
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- Product 4 -->
+
+                        <tr>
+
+                            <td>
+
+                                <img
+                                    src="images/speaker.jpg"
+                                    alt="Bluetooth Speaker"
+                                    class="table-product-image"
+                                >
+
+                            </td>
+
+
+                            <td>
+
+                                <strong>
+                                    Bluetooth Speaker
+                                </strong>
+
+                            </td>
+
+
+                            <td>
+                                Electronics
+                            </td>
+
+
+                            <td>
+                                ₹1,799
+                            </td>
+
+
+                            <td>
+                                0
+                            </td>
+
+
+                            <td>
+
+                                <span class="product-status out-of-stock">
+                                    Out of Stock
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a
+                                    href="edit-product.html"
+                                    class="btn btn-small"
+                                >
+                                    Edit
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+        </div>
+
+    </div>
+
+</main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

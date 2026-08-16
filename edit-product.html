@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Product - E-Commerce Store</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>E-Commerce Store</h1>
+
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <h2>Edit Product</h2>
+
+        <p>Update the details of your product.</p>
+
+
+        <hr>
+
+
+        <!-- Edit Product Form -->
+
+        <form>
+
+
+            <!-- Product ID -->
+
+            <div>
+
+                <label for="product-id">
+                    Product ID:
+                </label>
+
+                <input
+                    type="text"
+                    id="product-id"
+                    name="product-id"
+                    value="101"
+                    readonly
+                >
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Product Name -->
+
+            <div>
+
+                <label for="product-name">
+                    Product Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="product-name"
+                    name="product-name"
+                    value="Wireless Headphones"
+                    required
+                >
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Product Description -->
+
+            <div>
+
+                <label for="description">
+                    Product Description:
+                </label>
+
+                <br>
+
+                <textarea
+                    id="description"
+                    name="description"
+                    rows="5"
+                    cols="50"
+                >High quality wireless headphones with noise cancellation and long battery life.</textarea>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Category -->
+
+            <div>
+
+                <label for="category">
+                    Category:
+                </label>
+
+                <select
+                    id="category"
+                    name="category"
+                    required
+                >
+
+                    <option value="electronics" selected>
+                        Electronics
+                    </option>
+
+                    <option value="clothing">
+                        Clothing
+                    </option>
+
+                    <option value="shoes">
+                        Shoes
+                    </option>
+
+                    <option value="accessories">
+                        Accessories
+                    </option>
+
+                    <option value="home">
+                        Home & Kitchen
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Price -->
+
+            <div>
+
+                <label for="price">
+                    Price:
+                </label>
+
+                <input
+                    type="number"
+                    id="price"
+                    name="price"
+                    value="2499"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Discount -->
+
+            <div>
+
+                <label for="discount">
+                    Discount (%):
+                </label>
+
+                <input
+                    type="number"
+                    id="discount"
+                    name="discount"
+                    value="10"
+                    min="0"
+                    max="100"
+                >
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Stock -->
+
+            <div>
+
+                <label for="stock">
+                    Stock Quantity:
+                </label>
+
+                <input
+                    type="number"
+                    id="stock"
+                    name="stock"
+                    value="25"
+                    min="0"
+                    required
+                >
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Current Image -->
+
+            <div>
+
+                <p>Current Product Image:</p>
+
+                <img
+                    src="images/headphones.jpg"
+                    alt="Wireless Headphones"
+                    width="150"
+                >
+
+            </div>
+
+
+            <br>
+
+
+            <!-- New Image -->
+
+            <div>
+
+                <label for="product-image">
+                    Change Product Image:
+                </label>
+
+                <input
+                    type="file"
+                    id="product-image"
+                    name="product-image"
+                    accept="image/*"
+                >
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Product Status -->
+
+            <div>
+
+                <p>Product Status:</p>
+
+
+                <input
+                    type="radio"
+                    id="available"
+                    name="status"
+                    value="available"
+                    checked
+                >
+
+                <label for="available">
+                    Available
+                </label>
+
+
+                <input
+                    type="radio"
+                    id="unavailable"
+                    name="status"
+                    value="unavailable"
+                >
+
+                <label for="unavailable">
+                    Unavailable
+                </label>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Featured Product -->
+
+            <div>
+
+                <input
+                    type="checkbox"
+                    id="featured"
+                    name="featured"
+                    value="yes"
+                    checked
+                >
+
+                <label for="featured">
+                    Featured Product
+                </label>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- Buttons -->
+
+            <div>
+
+                <button type="submit">
+                    Update Product
+                </button>
+
+
+                <button type="reset">
+                    Reset Changes
+                </button>
+
+
+                <a href="products.html">
+                    Cancel
+                </a>
+
+            </div>
+
+
+        </form>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

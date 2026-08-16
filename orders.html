@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Orders - E-Commerce Store</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>E-Commerce Store</h1>
+
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <h2>Orders</h2>
+
+        <p>Manage all customer orders from here.</p>
+
+
+
+        <!-- Order Search -->
+
+        <section>
+
+            <h3>Search Orders</h3>
+
+            <form>
+
+                <label for="order-search">
+                    Search Order:
+                </label>
+
+                <input
+                    type="text"
+                    id="order-search"
+                    name="order-search"
+                    placeholder="Enter order ID or customer name"
+                >
+
+                <button type="submit">
+                    Search
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <br>
+
+
+
+        <!-- Order Filter -->
+
+        <section>
+
+            <label for="order-status">
+                Filter by Status:
+            </label>
+
+            <select id="order-status" name="order-status">
+
+                <option value="all">
+                    All Orders
+                </option>
+
+                <option value="pending">
+                    Pending
+                </option>
+
+                <option value="processing">
+                    Processing
+                </option>
+
+                <option value="shipped">
+                    Shipped
+                </option>
+
+                <option value="delivered">
+                    Delivered
+                </option>
+
+                <option value="cancelled">
+                    Cancelled
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- Orders Table -->
+
+        <section>
+
+            <h3>All Orders</h3>
+
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Order ID</th>
+
+                        <th>Customer</th>
+
+                        <th>Product</th>
+
+                        <th>Order Date</th>
+
+                        <th>Quantity</th>
+
+                        <th>Total Amount</th>
+
+                        <th>Payment</th>
+
+                        <th>Order Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <!-- Order 1 -->
+
+                    <tr>
+
+                        <td>#1001</td>
+
+                        <td>Rahul Sharma</td>
+
+                        <td>Wireless Headphones</td>
+
+                        <td>08 August 2026</td>
+
+                        <td>1</td>
+
+                        <td>₹2,499</td>
+
+                        <td>Paid</td>
+
+                        <td>Delivered</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Order 2 -->
+
+                    <tr>
+
+                        <td>#1002</td>
+
+                        <td>Priya Shah</td>
+
+                        <td>Smart Watch</td>
+
+                        <td>08 August 2026</td>
+
+                        <td>1</td>
+
+                        <td>₹3,999</td>
+
+                        <td>Paid</td>
+
+                        <td>Processing</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Order 3 -->
+
+                    <tr>
+
+                        <td>#1003</td>
+
+                        <td>Amit Patel</td>
+
+                        <td>Running Shoes</td>
+
+                        <td>07 August 2026</td>
+
+                        <td>2</td>
+
+                        <td>₹4,398</td>
+
+                        <td>Paid</td>
+
+                        <td>Shipped</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Order 4 -->
+
+                    <tr>
+
+                        <td>#1004</td>
+
+                        <td>Neha Khan</td>
+
+                        <td>Backpack</td>
+
+                        <td>07 August 2026</td>
+
+                        <td>1</td>
+
+                        <td>₹1,299</td>
+
+                        <td>Pending</td>
+
+                        <td>Pending</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Order 5 -->
+
+                    <tr>
+
+                        <td>#1005</td>
+
+                        <td>Arjun Mehta</td>
+
+                        <td>Bluetooth Speaker</td>
+
+                        <td>06 August 2026</td>
+
+                        <td>1</td>
+
+                        <td>₹1,799</td>
+
+                        <td>Paid</td>
+
+                        <td>Delivered</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Order 6 -->
+
+                    <tr>
+
+                        <td>#1006</td>
+
+                        <td>Sneha Joshi</td>
+
+                        <td>Smart Watch</td>
+
+                        <td>06 August 2026</td>
+
+                        <td>2</td>
+
+                        <td>₹7,998</td>
+
+                        <td>Paid</td>
+
+                        <td>Cancelled</td>
+
+                        <td>
+
+                            <a href="order-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- Order Summary -->
+
+        <section>
+
+            <h3>Order Summary</h3>
+
+            <ul>
+
+                <li>Total Orders: 250</li>
+
+                <li>Pending Orders: 15</li>
+
+                <li>Processing Orders: 20</li>
+
+                <li>Shipped Orders: 30</li>
+
+                <li>Delivered Orders: 175</li>
+
+                <li>Cancelled Orders: 10</li>
+
+            </ul>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- Back to Dashboard -->
+
+        <section>
+
+            <a href="dashboard.html">
+                Back to Dashboard
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

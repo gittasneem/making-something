@@ -1,0 +1,1398 @@
+/* ========================================
+   BASIC RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   BODY
+======================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+header {
+    background-color: #1e293b;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    padding: 15px 30px;
+}
+
+.logo {
+    margin: 0;
+    white-space: nowrap;
+}
+
+
+
+
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex: 1;
+
+    margin-left: 50px;
+}
+
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+
+    padding: 10px 15px;
+}
+
+
+.main-nav a:hover {
+    background-color: #334155;
+    border-radius: 5px;
+}
+
+.header-container nav {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex: 1;
+
+    margin-left: 50px;
+}
+
+
+.header-container nav a {
+    color: white;
+
+    text-decoration: none;
+
+    padding: 10px 15px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+}
+
+
+.header-container nav a:hover {
+    color: #93c5fd;
+}
+
+.main-nav {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+main {
+    padding: 30px;
+}
+
+
+main h2 {
+    margin-bottom: 10px;
+}
+
+
+main p {
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+aside {
+    background-color: white;
+    padding: 20px;
+    width: 220px;
+    margin-bottom: 30px;
+}
+
+
+aside h2 {
+    margin-bottom: 15px;
+}
+
+
+aside ul {
+    list-style: none;
+}
+
+
+aside li {
+    margin-bottom: 12px;
+}
+
+
+aside a {
+    text-decoration: none;
+    color: #333;
+}
+
+
+aside a:hover {
+    color: #2563eb;
+}
+
+
+/* ========================================
+   SECTIONS
+======================================== */
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+
+/* ========================================
+   STATISTICS
+======================================== */
+
+.statistics {
+    display: flex;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+
+.stat-card {
+    flex: 1;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.2s;
+}
+
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   STAT ICON
+======================================== */
+
+.stat-icon {
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: #eff6ff;
+
+    color: #2563eb;
+
+    border-radius: 10px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    flex-shrink: 0;
+}
+
+/* ========================================
+   STAT INFORMATION
+======================================== */
+
+.stat-info h3 {
+    margin-bottom: 5px;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    font-weight: normal;
+}
+
+
+.stat-info p {
+    margin: 0 0 5px 0;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #1e293b;
+}
+
+
+.stat-change {
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+
+.stat-change.positive {
+    color: #16a34a;
+}
+
+
+.stat-change.negative {
+    color: #dc2626;
+}
+
+/* ========================================
+   ORDERS TABLE
+======================================== */
+
+.orders-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+    background-color: white;
+}
+
+
+.orders-table th {
+    background-color: #1e293b;
+
+    color: white;
+
+    padding: 15px;
+
+    text-align: left;
+}
+
+
+.orders-table td {
+    padding: 15px;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+/* ========================================
+   TABLE HOVER
+======================================== */
+
+.orders-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* ========================================
+   ORDER STATUS
+======================================== */
+
+.status {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+
+.delivered {
+    background-color: #dcfce7;
+
+    color: #166534;
+}
+
+
+.processing {
+    background-color: #fef3c7;
+
+    color: #92400e;
+}
+
+
+.shipped {
+    background-color: #dbeafe;
+
+    color: #1e40af;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.btn {
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    font-size: 14px;
+}
+
+
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* ========================================
+   DASHBOARD HEADINGS
+======================================== */
+
+.dashboard-content > h2 {
+    font-size: 28px;
+
+    margin-bottom: 8px;
+}
+
+
+.dashboard-content > p {
+    color: #64748b;
+
+    margin-bottom: 25px;
+}
+
+
+.dashboard-content section h3 {
+    font-size: 20px;
+
+    margin-bottom: 15px;
+}
+
+/* ========================================
+   TABLE
+======================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+
+th {
+    background-color: #1e293b;
+    color: white;
+}
+
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    opacity: 0.85;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* ========================================
+   DASHBOARD LAYOUT
+======================================== */
+
+.dashboard-layout {
+    display: flex;
+
+    min-height: 600px;
+}
+
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+.sidebar {
+    width: 220px;
+
+    background-color: #ffffff;
+
+    padding: 25px;
+
+    border-right: 1px solid #ddd;
+}
+
+
+.sidebar h2 {
+    margin-bottom: 25px;
+}
+
+
+.sidebar ul {
+    list-style: none;
+}
+
+
+.sidebar li {
+    margin-bottom: 15px;
+}
+
+
+.sidebar a {
+    display: block;
+
+    padding: 10px;
+
+    color: #333;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+}
+
+
+.sidebar a:hover {
+    background-color: #e2e8f0;
+
+    color: #2563eb;
+}
+
+
+/* ========================================
+   DASHBOARD CONTENT
+======================================== */
+
+.dashboard-content {
+    flex: 1;
+
+    padding: 30px;
+}
+
+/* ========================================
+   SIDEBAR ACTIVE LINK
+======================================== */
+
+.sidebar a.active {
+    background-color: #2563eb;
+
+    color: white;
+
+    font-weight: bold;
+}
+
+/* ========================================
+   SIDEBAR IMPROVEMENT
+======================================== */
+
+.sidebar {
+    width: 220px;
+
+    background-color: white;
+
+    padding: 25px 15px;
+
+    border-right: 1px solid #e2e8f0;
+}
+
+
+.sidebar h2 {
+    padding: 0 10px;
+
+    margin-bottom: 25px;
+
+    font-size: 20px;
+}
+
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+
+.sidebar a {
+    display: block;
+
+    padding: 12px 15px;
+
+    color: #475569;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    transition: 0.2s;
+}
+
+
+.sidebar a:hover {
+    background-color: #f1f5f9;
+
+    color: #2563eb;
+}
+
+
+.sidebar a.active {
+    background-color: #2563eb;
+
+    color: white;
+
+    font-weight: bold;
+}
+/* ========================================
+   DASHBOARD BOTTOM
+======================================== */
+
+.dashboard-bottom {
+    display: flex;
+
+    gap: 25px;
+
+    margin-top: 25px;
+}
+
+
+.dashboard-box {
+    flex: 1;
+
+    min-width: 0;
+}
+
+/* ========================================
+   TOP PRODUCTS
+======================================== */
+
+.product-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.product-item:last-child {
+    border-bottom: none;
+}
+
+
+.product-item p {
+    margin-top: 5px;
+
+    margin-bottom: 0;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+/* ========================================
+   PRODUCT INFO
+======================================== */
+
+.product-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* ========================================
+   PRODUCT IMAGE
+======================================== */
+
+.product-info img {
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+/* ========================================
+   PRODUCT IMAGE HOVER
+======================================== */
+
+.product-info img {
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    transition: transform 0.2s;
+}
+
+
+.product-info img:hover {
+    transform: scale(1.08);
+}
+
+/* ========================================
+   SALES OVERVIEW
+======================================== */
+
+.sales-section {
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    border: 1px solid #e2e8f0;
+
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   SECTION HEADER
+======================================== */
+
+.section-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+
+.section-header h3 {
+    margin-bottom: 5px;
+}
+
+
+.section-header p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   SALES FILTER
+======================================== */
+
+.sales-filter {
+    padding: 8px 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 6px;
+
+    background-color: white;
+
+    cursor: pointer;
+}
+
+
+/* ========================================
+   SALES SUMMARY
+======================================== */
+
+.sales-summary {
+    margin-bottom: 20px;
+}
+
+
+.sales-summary span {
+    display: block;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin-bottom: 5px;
+}
+
+
+.sales-summary strong {
+    font-size: 28px;
+
+    color: #1e293b;
+}
+
+
+/* ========================================
+   CHART
+======================================== */
+
+.chart {
+    height: 250px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-around;
+
+    gap: 20px;
+
+    padding: 20px 10px 0;
+
+    border-bottom: 1px solid #cbd5e1;
+}
+
+
+/* ========================================
+   CHART BAR CONTAINER
+======================================== */
+
+.chart-bar-container {
+    height: 100%;
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* ========================================
+   CHART BAR
+======================================== */
+
+.chart-bar {
+    width: 45px;
+
+    max-width: 100%;
+
+    background-color: #2563eb;
+
+    border-radius: 6px 6px 0 0;
+
+    transition: height 0.3s;
+}
+
+
+.chart-bar:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* ========================================
+   MONTH LABEL
+======================================== */
+
+.chart-bar-container span {
+    color: #64748b;
+
+    font-size: 13px;
+}
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+
+/* Tablets */
+
+@media (max-width: 1000px) {
+
+    .header-container {
+        padding: 15px 20px;
+    }
+
+
+    .main-nav {
+        margin-left: 20px;
+    }
+
+
+    .main-nav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+
+    .statistics {
+        flex-wrap: wrap;
+    }
+
+
+    .stat-card {
+        flex: 1 1 45%;
+    }
+
+
+    .dashboard-bottom {
+        flex-direction: column;
+    }
+
+}
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    /* Header */
+
+    .header-container {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        padding: 15px;
+    }
+
+
+    .main-nav {
+        width: 100%;
+
+        margin-left: 0;
+
+        flex-wrap: wrap;
+
+        justify-content: flex-start;
+
+        gap: 5px;
+    }
+
+
+    .main-nav a {
+        padding: 8px 10px;
+
+        font-size: 13px;
+    }
+
+
+    /* Dashboard */
+
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+
+    /* Sidebar */
+
+    .sidebar {
+        width: 100%;
+
+        border-right: none;
+
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+
+    .sidebar ul {
+        display: flex;
+
+        flex-wrap: wrap;
+
+        gap: 5px;
+    }
+
+
+    .sidebar li {
+        margin-bottom: 0;
+    }
+
+
+    .sidebar a {
+        padding: 8px 12px;
+    }
+
+
+    /* Dashboard Content */
+
+    .dashboard-content {
+        padding: 15px;
+    }
+
+
+    /* Statistics */
+
+    .statistics {
+        flex-direction: column;
+    }
+
+
+    .stat-card {
+        width: 100%;
+    }
+
+
+    /* Sales */
+
+    .sales-section {
+        padding: 15px;
+    }
+
+
+    .section-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .sales-filter {
+        width: 100%;
+    }
+
+
+    /* Chart */
+
+    .chart {
+        height: 200px;
+
+        gap: 8px;
+
+        padding-left: 5px;
+
+        padding-right: 5px;
+    }
+
+
+    .chart-bar {
+        width: 25px;
+    }
+
+
+    /* Bottom Sections */
+
+    .dashboard-bottom {
+        flex-direction: column;
+    }
+
+
+    /* Tables */
+
+    .orders-table {
+        font-size: 13px;
+    }
+
+
+    .orders-table th,
+    .orders-table td {
+        padding: 8px;
+    }
+
+}
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.page-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+
+.page-header h2 {
+    margin-bottom: 5px;
+}
+
+
+.page-header p {
+    color: #64748b;
+
+    margin: 0;
+}
+
+/* ========================================
+   PRODUCT CONTROLS(products.html code starts here)
+======================================== */
+
+.product-controls {
+    display: flex;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.search-input {
+    flex: 1;
+
+    padding: 12px 15px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+
+.category-filter {
+    width: 200px;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 6px;
+
+    background-color: white;
+}
+
+
+.search-input:focus,
+.category-filter:focus {
+    outline: none;
+
+    border-color: #2563eb;
+}
+/* ========================================
+   PRODUCTS TABLE
+======================================== */
+
+.products-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 15px;
+}
+
+
+.products-table th {
+    background-color: #1e293b;
+
+    color: white;
+
+    padding: 14px;
+
+    text-align: left;
+}
+
+
+.products-table td {
+    padding: 14px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    vertical-align: middle;
+}
+
+
+.products-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+/* ========================================
+   TABLE PRODUCT IMAGE
+======================================== */
+
+.table-product-image {
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+/* ========================================
+   PRODUCT STATUS
+======================================== */
+
+.product-status {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+.in-stock {
+    background-color: #dcfce7;
+
+    color: #166534;
+}
+
+
+.low-stock {
+    background-color: #fef3c7;
+
+    color: #92400e;
+}
+
+
+.out-of-stock {
+    background-color: #fee2e2;
+
+    color: #991b1b;
+}
+/* ========================================
+   SMALL BUTTON
+======================================== */
+
+.btn-small {
+    padding: 7px 12px;
+
+    font-size: 12px;
+}
+/* ========================================
+   ADD PRODUCT FORM
+======================================== */
+
+.product-form {
+    max-width: 900px;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+/* ========================================
+   FORM GROUP
+======================================== */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    font-family: inherit;
+
+    box-sizing: border-box;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+/* ========================================
+   FORM ROW
+======================================== */
+
+.form-row {
+    display: flex;
+
+    gap: 20px;
+}
+
+
+.form-row .form-group {
+    flex: 1;
+}
+/* ========================================
+   FILE INPUT
+======================================== */
+
+.form-group input[type="file"] {
+    padding: 10px;
+
+    background-color: #f8fafc;
+
+    cursor: pointer;
+}/* ========================================
+   FORM ACTIONS
+======================================== */
+
+.form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 25px;
+}
+/* ========================================
+   SECONDARY BUTTON
+======================================== */
+
+.btn-secondary {
+    background-color: #e2e8f0;
+
+    color: #334155;
+}
+
+
+.btn-secondary:hover {
+    background-color: #cbd5e1;
+
+    color: #1e293b;
+}
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        padding: 15px 20px;
+    }
+
+
+    header nav {
+        width: 100%;
+
+        margin-left: 0;
+
+        flex-wrap: wrap;
+
+        justify-content: flex-start;
+
+        gap: 5px;
+    }
+
+
+    header nav a {
+        padding: 8px 10px;
+
+        font-size: 13px;
+    }
+
+}

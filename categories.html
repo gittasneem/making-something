@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customers - E-Commerce Store</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>E-Commerce Store</h1>
+
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="orders.html">Orders</a>
+
+            <a href="customers.html">Customers</a>
+
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <h2>Customers</h2>
+
+        <p>Manage all registered customers.</p>
+
+
+
+        <!-- Customer Search -->
+
+        <section>
+
+            <h3>Search Customers</h3>
+
+            <form>
+
+                <label for="customer-search">
+                    Search Customer:
+                </label>
+
+                <input
+                    type="text"
+                    id="customer-search"
+                    name="customer-search"
+                    placeholder="Enter customer name or email"
+                >
+
+                <button type="submit">
+                    Search
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <br>
+
+
+
+        <!-- Customer Status Filter -->
+
+        <section>
+
+            <label for="customer-status">
+                Filter by Status:
+            </label>
+
+            <select id="customer-status" name="customer-status">
+
+                <option value="all">
+                    All Customers
+                </option>
+
+                <option value="active">
+                    Active
+                </option>
+
+                <option value="inactive">
+                    Inactive
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <br>
+
+
+
+        <!-- Customers Table -->
+
+        <section>
+
+            <h3>Customer List</h3>
+
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Customer ID</th>
+
+                        <th>Name</th>
+
+                        <th>Email</th>
+
+                        <th>Phone</th>
+
+                        <th>Total Orders</th>
+
+                        <th>Total Spent</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <!-- Customer 1 -->
+
+                    <tr>
+
+                        <td>C001</td>
+
+                        <td>Rahul Sharma</td>
+
+                        <td>rahul@example.com</td>
+
+                        <td>9876543210</td>
+
+                        <td>12</td>
+
+                        <td>₹28,500</td>
+
+                        <td>Active</td>
+
+                        <td>
+
+                            <a href="customer-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Customer 2 -->
+
+                    <tr>
+
+                        <td>C002</td>
+
+                        <td>Priya Shah</td>
+
+                        <td>priya@example.com</td>
+
+                        <td>9876543211</td>
+
+                        <td>8</td>
+
+                        <td>₹19,800</td>
+
+                        <td>Active</td>
+
+                        <td>
+
+                            <a href="customer-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Customer 3 -->
+
+                    <tr>
+
+                        <td>C003</td>
+
+                        <td>Amit Patel</td>
+
+                        <td>amit@example.com</td>
+
+                        <td>9876543212</td>
+
+                        <td>5</td>
+
+                        <td>₹12,450</td>
+
+                        <td>Active</td>
+
+                        <td>
+
+                            <a href="customer-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Customer 4 -->
+
+                    <tr>
+
+                        <td>C004</td>
+
+                        <td>Neha Khan</td>
+
+                        <td>neha@example.com</td>
+
+                        <td>9876543213</td>
+
+                        <td>3</td>
+
+                        <td>₹6,700</td>
+
+                        <td>Active</td>
+
+                        <td>
+
+                            <a href="customer-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- Customer 5 -->
+
+                    <tr>
+
+                        <td>C005</td>
+
+                        <td>Arjun Mehta</td>
+
+                        <td>arjun@example.com</td>
+
+                        <td>9876543214</td>
+
+                        <td>1</td>
+
+                        <td>₹1,799</td>
+
+                        <td>Inactive</td>
+
+                        <td>
+
+                            <a href="customer-details.html">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <br>
+
+
+
+        <!-- Customer Statistics -->
+
+        <section>
+
+            <h3>Customer Statistics</h3>
+
+            <ul>
+
+                <li>Total Customers: 540</li>
+
+                <li>Active Customers: 500</li>
+
+                <li>Inactive Customers: 40</li>
+
+                <li>New Customers This Month: 35</li>
+
+            </ul>
+
+        </section>
+
+
+        <br>
+
+
+
+        <!-- Navigation -->
+
+        <section>
+
+            <a href="dashboard.html">
+                Back to Dashboard
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
