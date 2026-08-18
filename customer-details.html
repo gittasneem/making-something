@@ -1,13 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
 
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
     <title>Customer Details - E-Commerce Store</title>
+
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
@@ -19,26 +25,38 @@
 
     <header>
 
-        <h1>E-Commerce Store</h1>
+        <div class="header-container">
+
+            <h1 class="logo">
+                E-Commerce Store
+            </h1>
 
 
-        <!-- Navigation -->
+            <nav>
 
-        <nav>
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
 
-            <a href="dashboard.html">Dashboard</a>
+                <a href="products.html">
+                    Products
+                </a>
 
-            <a href="products.html">Products</a>
+                <a href="orders.html">
+                    Orders
+                </a>
 
-            <a href="orders.html">Orders</a>
+                <a href="customers.html">
+                    Customers
+                </a>
 
-            <a href="customers.html">Customers</a>
+                <a href="settings.html">
+                    Settings
+                </a>
 
-            <a href="categories.html">Categories</a>
+            </nav>
 
-            <a href="settings.html">Settings</a>
-
-        </nav>
+        </div>
 
     </header>
 
@@ -48,370 +66,422 @@
 
     <main>
 
-        <h2>Customer Details</h2>
+        <div class="dashboard-layout">
 
-        <p>View complete information about this customer.</p>
 
+            <!-- Sidebar -->
 
-        <hr>
+            <aside class="sidebar">
 
+                <h2>
+                    Admin Panel
+                </h2>
 
+                <ul>
 
-        <!-- Customer Profile -->
+                    <li>
+                        <a href="dashboard.html">
+                            Dashboard
+                        </a>
+                    </li>
 
-        <section>
+                    <li>
+                        <a href="products.html">
+                            Products
+                        </a>
+                    </li>
 
-            <h3>Customer Profile</h3>
+                    <li>
+                        <a href="orders.html">
+                            Orders
+                        </a>
+                    </li>
 
+                    <li>
+                        <a
+                            href="customers.html"
+                            class="active"
+                        >
+                            Customers
+                        </a>
+                    </li>
 
-            <p>
-                <strong>Customer ID:</strong>
-                C001
-            </p>
+                    <li>
+                        <a href="categories.html">
+                            Categories
+                        </a>
+                    </li>
 
+                    <li>
+                        <a href="reviews.html">
+                            Reviews
+                        </a>
+                    </li>
 
-            <p>
-                <strong>Name:</strong>
-                Rahul Sharma
-            </p>
+                    <li>
+                        <a href="settings.html">
+                            Settings
+                        </a>
+                    </li>
 
+                </ul>
 
-            <p>
-                <strong>Email:</strong>
-                rahul@example.com
-            </p>
+            </aside>
 
 
-            <p>
-                <strong>Phone:</strong>
-                9876543210
-            </p>
 
+            <!-- Customer Details Content -->
 
-            <p>
-                <strong>Date Joined:</strong>
-                15 January 2026
-            </p>
+            <div class="dashboard-content">
 
 
-            <p>
-                <strong>Account Status:</strong>
-                Active
-            </p>
+                <!-- Page Header -->
 
-        </section>
+                <div class="page-header">
 
+                    <div>
 
-        <hr>
+                        <h2>
+                            Customer Details
+                        </h2>
 
+                        <p>
+                            View customer information and order history.
+                        </p>
 
+                    </div>
 
-        <!-- Customer Address -->
 
-        <section>
+                    <a
+                        href="customers.html"
+                        class="btn btn-secondary"
+                    >
+                        ← Back to Customers
+                    </a>
 
-            <h3>Address</h3>
+                </div>
 
 
-            <address>
 
-                Rahul Sharma<br>
+                <!-- Customer Profile -->
 
-                25 MG Road<br>
+                <section class="customer-profile-card">
 
-                Andheri West<br>
 
-                Mumbai, Maharashtra<br>
+                    <div class="customer-profile-header">
 
-                400058<br>
 
-                India
+                        <div class="customer-avatar">
 
-            </address>
+                            RS
 
-        </section>
+                        </div>
 
 
-        <hr>
+                        <div>
 
+                            <h3>
+                                Rahul Sharma
+                            </h3>
 
+                            <p>
+                                Customer since August 2025
+                            </p>
 
-        <!-- Customer Statistics -->
+                        </div>
 
-        <section>
 
-            <h3>Customer Statistics</h3>
+                    </div>
 
 
-            <ul>
+                    <hr>
 
-                <li>
-                    Total Orders: 12
-                </li>
 
-                <li>
-                    Completed Orders: 10
-                </li>
+                    <!-- Customer Information -->
 
-                <li>
-                    Pending Orders: 1
-                </li>
+                    <div class="customer-info-grid">
 
-                <li>
-                    Cancelled Orders: 1
-                </li>
 
-                <li>
-                    Total Spent: ₹28,500
-                </li>
+                        <div class="customer-info">
 
-            </ul>
+                            <h4>
+                                Contact Information
+                            </h4>
 
-        </section>
+                            <p>
+                                <strong>Email:</strong>
+                                rahul@example.com
+                            </p>
 
+                            <p>
+                                <strong>Phone:</strong>
+                                +91 9876543210
+                            </p>
 
-        <hr>
+                        </div>
 
 
 
-        <!-- Order History -->
+                        <div class="customer-info">
 
-        <section>
+                            <h4>
+                                Address
+                            </h4>
 
-            <h3>Order History</h3>
+                            <p>
+                                123 MG Road
+                            </p>
 
+                            <p>
+                                Mumbai, Maharashtra - 400001
+                            </p>
 
-            <table border="1">
+                            <p>
+                                India
+                            </p>
 
-                <thead>
+                        </div>
 
-                    <tr>
 
-                        <th>Order ID</th>
+                    </div>
 
-                        <th>Order Date</th>
 
-                        <th>Product</th>
+                </section>
 
-                        <th>Amount</th>
 
-                        <th>Payment</th>
 
-                        <th>Status</th>
+                <!-- Customer Statistics -->
 
-                        <th>Action</th>
+                <section class="customer-stats">
 
-                    </tr>
 
-                </thead>
+                    <div class="customer-stat-card">
 
+                        <span>
+                            Total Orders
+                        </span>
 
-                <tbody>
+                        <strong>
+                            12
+                        </strong>
 
+                    </div>
 
-                    <!-- Order 1 -->
 
-                    <tr>
+                    <div class="customer-stat-card">
 
-                        <td>#1001</td>
+                        <span>
+                            Total Spent
+                        </span>
 
-                        <td>08 August 2026</td>
+                        <strong>
+                            ₹28,450
+                        </strong>
 
-                        <td>Wireless Headphones</td>
+                    </div>
 
-                        <td>₹2,499</td>
 
-                        <td>Paid</td>
+                    <div class="customer-stat-card">
 
-                        <td>Delivered</td>
+                        <span>
+                            Last Order
+                        </span>
 
-                        <td>
+                        <strong>
+                            08 Aug 2026
+                        </strong>
 
-                            <a href="order-details.html">
-                                View Order
-                            </a>
+                    </div>
 
-                        </td>
 
-                    </tr>
+                </section>
 
 
-                    <!-- Order 2 -->
 
-                    <tr>
+                <!-- Order History -->
 
-                        <td>#0985</td>
+                <section class="customer-orders">
 
-                        <td>25 July 2026</td>
 
-                        <td>Smart Watch</td>
+                    <h3>
+                        Order History
+                    </h3>
 
-                        <td>₹3,999</td>
 
-                        <td>Paid</td>
+                    <div class="table-container">
 
-                        <td>Delivered</td>
+                        <table class="orders-table">
 
-                        <td>
+                            <thead>
 
-                            <a href="order-details.html">
-                                View Order
-                            </a>
+                                <tr>
 
-                        </td>
+                                    <th>
+                                        Order ID
+                                    </th>
 
-                    </tr>
+                                    <th>
+                                        Product
+                                    </th>
 
+                                    <th>
+                                        Date
+                                    </th>
 
-                    <!-- Order 3 -->
+                                    <th>
+                                        Total
+                                    </th>
 
-                    <tr>
+                                    <th>
+                                        Status
+                                    </th>
 
-                        <td>#0962</td>
+                                    <th>
+                                        Action
+                                    </th>
 
-                        <td>12 July 2026</td>
+                                </tr>
 
-                        <td>Running Shoes</td>
+                            </thead>
 
-                        <td>₹2,199</td>
 
-                        <td>Paid</td>
+                            <tbody>
 
-                        <td>Delivered</td>
 
-                        <td>
+                                <tr>
 
-                            <a href="order-details.html">
-                                View Order
-                            </a>
+                                    <td>
+                                        #1001
+                                    </td>
 
-                        </td>
+                                    <td>
+                                        Wireless Headphones
+                                    </td>
 
-                    </tr>
+                                    <td>
+                                        08 August 2026
+                                    </td>
 
+                                    <td>
+                                        ₹2,499
+                                    </td>
 
-                    <!-- Order 4 -->
+                                    <td>
 
-                    <tr>
+                                        <span class="product-status in-stock">
+                                            Delivered
+                                        </span>
 
-                        <td>#0945</td>
+                                    </td>
 
-                        <td>30 June 2026</td>
+                                    <td>
 
-                        <td>Backpack</td>
+                                        <a
+                                            href="order-details.html"
+                                            class="btn btn-small"
+                                        >
+                                            View
+                                        </a>
 
-                        <td>₹1,299</td>
+                                    </td>
 
-                        <td>Paid</td>
+                                </tr>
 
-                        <td>Delivered</td>
 
-                        <td>
 
-                            <a href="order-details.html">
-                                View Order
-                            </a>
+                                <tr>
 
-                        </td>
+                                    <td>
+                                        #0995
+                                    </td>
 
-                    </tr>
+                                    <td>
+                                        Bluetooth Speaker
+                                    </td>
 
+                                    <td>
+                                        20 July 2026
+                                    </td>
 
-                </tbody>
+                                    <td>
+                                        ₹1,799
+                                    </td>
 
-            </table>
+                                    <td>
 
-        </section>
+                                        <span class="product-status in-stock">
+                                            Delivered
+                                        </span>
 
+                                    </td>
 
-        <hr>
+                                    <td>
 
+                                        <a
+                                            href="order-details.html"
+                                            class="btn btn-small"
+                                        >
+                                            View
+                                        </a>
 
+                                    </td>
 
-        <!-- Customer Notes -->
+                                </tr>
 
-        <section>
 
-            <h3>Customer Notes</h3>
 
+                                <tr>
 
-            <form>
+                                    <td>
+                                        #0982
+                                    </td>
 
-                <label for="customer-notes">
-                    Add a note about this customer:
-                </label>
+                                    <td>
+                                        Smart Watch
+                                    </td>
 
-                <br>
+                                    <td>
+                                        10 June 2026
+                                    </td>
 
+                                    <td>
+                                        ₹3,999
+                                    </td>
 
-                <textarea
-                    id="customer-notes"
-                    name="customer-notes"
-                    rows="5"
-                    cols="50"
-                    placeholder="Enter customer notes"
-                ></textarea>
+                                    <td>
 
+                                        <span class="product-status low-stock">
+                                            Processing
+                                        </span>
 
-                <br><br>
+                                    </td>
 
+                                    <td>
 
-                <button type="submit">
-                    Save Note
-                </button>
+                                        <a
+                                            href="order-details.html"
+                                            class="btn btn-small"
+                                        >
+                                            View
+                                        </a>
 
-            </form>
+                                    </td>
 
-        </section>
+                                </tr>
 
 
-        <hr>
+                            </tbody>
 
+                        </table>
 
+                    </div>
 
-        <!-- Account Actions -->
+                </section>
 
-        <section>
 
-            <h3>Account Actions</h3>
+            </div>
 
-
-            <button type="button">
-                Edit Customer
-            </button>
-
-
-            <button type="button">
-                Deactivate Account
-            </button>
-
-
-            <button type="button">
-                Delete Customer
-            </button>
-
-        </section>
-
-
-        <br>
-
-
-
-        <!-- Navigation -->
-
-        <section>
-
-            <a href="customers.html">
-                Back to Customers
-            </a>
-
-            &nbsp;&nbsp;
-
-            <a href="dashboard.html">
-                Back to Dashboard
-            </a>
-
-        </section>
+        </div>
 
     </main>
 

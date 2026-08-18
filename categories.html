@@ -1,13 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
 
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
-    <title>Customers - E-Commerce Store</title>
+    <title>Categories - E-Commerce Store</title>
+
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
@@ -19,24 +25,38 @@
 
     <header>
 
-        <h1>E-Commerce Store</h1>
+        <div class="header-container">
+
+            <h1 class="logo">
+                E-Commerce Store
+            </h1>
 
 
-        <!-- Navigation -->
+            <nav>
 
-        <nav>
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
 
-            <a href="dashboard.html">Dashboard</a>
+                <a href="products.html">
+                    Products
+                </a>
 
-            <a href="products.html">Products</a>
+                <a href="orders.html">
+                    Orders
+                </a>
 
-            <a href="orders.html">Orders</a>
+                <a href="customers.html">
+                    Customers
+                </a>
 
-            <a href="customers.html">Customers</a>
+                <a href="settings.html">
+                    Settings
+                </a>
 
-            <a href="settings.html">Settings</a>
+            </nav>
 
-        </nav>
+        </div>
 
     </header>
 
@@ -46,307 +66,299 @@
 
     <main>
 
-        <h2>Customers</h2>
+        <div class="dashboard-layout">
 
-        <p>Manage all registered customers.</p>
 
+            <!-- Sidebar -->
 
+            <aside class="sidebar">
 
-        <!-- Customer Search -->
+                <h2>
+                    Admin Panel
+                </h2>
 
-        <section>
+                <ul>
 
-            <h3>Search Customers</h3>
+                    <li>
+                        <a href="dashboard.html">
+                            Dashboard
+                        </a>
+                    </li>
 
-            <form>
+                    <li>
+                        <a href="products.html">
+                            Products
+                        </a>
+                    </li>
 
-                <label for="customer-search">
-                    Search Customer:
-                </label>
+                    <li>
+                        <a href="orders.html">
+                            Orders
+                        </a>
+                    </li>
 
-                <input
-                    type="text"
-                    id="customer-search"
-                    name="customer-search"
-                    placeholder="Enter customer name or email"
-                >
+                    <li>
+                        <a href="customers.html">
+                            Customers
+                        </a>
+                    </li>
 
-                <button type="submit">
-                    Search
-                </button>
+                    <li>
+                        <a
+                            href="categories.html"
+                            class="active"
+                        >
+                            Categories
+                        </a>
+                    </li>
 
-            </form>
+                    <li>
+                        <a href="reviews.html">
+                            Reviews
+                        </a>
+                    </li>
 
-        </section>
+                    <li>
+                        <a href="settings.html">
+                            Settings
+                        </a>
+                    </li>
 
+                </ul>
 
-        <br>
+            </aside>
 
 
 
-        <!-- Customer Status Filter -->
+            <!-- Categories Content -->
 
-        <section>
+            <div class="dashboard-content">
 
-            <label for="customer-status">
-                Filter by Status:
-            </label>
 
-            <select id="customer-status" name="customer-status">
+                <!-- Page Header -->
 
-                <option value="all">
-                    All Customers
-                </option>
+                <div class="page-header">
 
-                <option value="active">
-                    Active
-                </option>
+                    <div>
 
-                <option value="inactive">
-                    Inactive
-                </option>
+                        <h2>
+                            Categories
+                        </h2>
 
-            </select>
+                        <p>
+                            Manage product categories.
+                        </p>
 
-        </section>
+                    </div>
 
 
-        <br>
+                    <a
+                        href="add-category.html"
+                        class="btn"
+                    >
+                        + Add Category
+                    </a>
 
+                </div>
 
 
-        <!-- Customers Table -->
 
-        <section>
+                <!-- Categories Table -->
 
-            <h3>Customer List</h3>
+                <section class="categories-section">
 
+                    <div class="table-container">
 
-            <table border="1">
+                        <table class="categories-table">
 
-                <thead>
+                            <thead>
 
-                    <tr>
+                                <tr>
 
-                        <th>Customer ID</th>
+                                    <th>
+                                        Category
+                                    </th>
 
-                        <th>Name</th>
+                                    <th>
+                                        Description
+                                    </th>
 
-                        <th>Email</th>
+                                    <th>
+                                        Products
+                                    </th>
 
-                        <th>Phone</th>
+                                    <th>
+                                        Action
+                                    </th>
 
-                        <th>Total Orders</th>
+                                </tr>
 
-                        <th>Total Spent</th>
+                            </thead>
 
-                        <th>Status</th>
 
-                        <th>Action</th>
+                            <tbody>
 
-                    </tr>
 
-                </thead>
+                                <tr>
 
+                                    <td>
+                                        Electronics
+                                    </td>
 
-                <tbody>
+                                    <td>
+                                        Gadgets, devices and electronic accessories.
+                                    </td>
 
+                                    <td>
+                                        24
+                                    </td>
 
-                    <!-- Customer 1 -->
+                                    <td>
 
-                    <tr>
+                                        <a
+                                            href="edit-category.html"
+                                            class="btn btn-small"
+                                        >
+                                            Edit
+                                        </a>
 
-                        <td>C001</td>
+                                    </td>
 
-                        <td>Rahul Sharma</td>
+                                </tr>
 
-                        <td>rahul@example.com</td>
 
-                        <td>9876543210</td>
 
-                        <td>12</td>
+                                <tr>
 
-                        <td>₹28,500</td>
+                                    <td>
+                                        Fashion
+                                    </td>
 
-                        <td>Active</td>
+                                    <td>
+                                        Clothing and fashion accessories.
+                                    </td>
 
-                        <td>
+                                    <td>
+                                        18
+                                    </td>
 
-                            <a href="customer-details.html">
-                                View
-                            </a>
+                                    <td>
 
-                        </td>
+                                        <a
+                                            href="edit-category.html"
+                                            class="btn btn-small"
+                                        >
+                                            Edit
+                                        </a>
 
-                    </tr>
+                                    </td>
 
+                                </tr>
 
 
-                    <!-- Customer 2 -->
 
-                    <tr>
+                                <tr>
 
-                        <td>C002</td>
+                                    <td>
+                                        Footwear
+                                    </td>
 
-                        <td>Priya Shah</td>
+                                    <td>
+                                        Shoes, sandals and other footwear.
+                                    </td>
 
-                        <td>priya@example.com</td>
+                                    <td>
+                                        12
+                                    </td>
 
-                        <td>9876543211</td>
+                                    <td>
 
-                        <td>8</td>
+                                        <a
+                                            href="edit-category.html"
+                                            class="btn btn-small"
+                                        >
+                                            Edit
+                                        </a>
 
-                        <td>₹19,800</td>
+                                    </td>
 
-                        <td>Active</td>
+                                </tr>
 
-                        <td>
 
-                            <a href="customer-details.html">
-                                View
-                            </a>
 
-                        </td>
+                                <tr>
 
-                    </tr>
+                                    <td>
+                                        Accessories
+                                    </td>
 
+                                    <td>
+                                        Bags, watches and other accessories.
+                                    </td>
 
+                                    <td>
+                                        16
+                                    </td>
 
-                    <!-- Customer 3 -->
+                                    <td>
 
-                    <tr>
+                                        <a
+                                            href="edit-category.html"
+                                            class="btn btn-small"
+                                        >
+                                            Edit
+                                        </a>
 
-                        <td>C003</td>
+                                    </td>
 
-                        <td>Amit Patel</td>
+                                </tr>
 
-                        <td>amit@example.com</td>
 
-                        <td>9876543212</td>
+                            </tbody>
 
-                        <td>5</td>
+                        </table>
 
-                        <td>₹12,450</td>
+                    </div>
 
-                        <td>Active</td>
+                </section>
 
-                        <td>
 
-                            <a href="customer-details.html">
-                                View
-                            </a>
 
-                        </td>
+                <!-- Category Summary -->
 
-                    </tr>
+                <section class="category-summary">
 
+                    <div class="category-summary-card">
 
+                        <span>
+                            Total Categories
+                        </span>
 
-                    <!-- Customer 4 -->
+                        <strong>
+                            4
+                        </strong>
 
-                    <tr>
+                    </div>
 
-                        <td>C004</td>
 
-                        <td>Neha Khan</td>
+                    <div class="category-summary-card">
 
-                        <td>neha@example.com</td>
+                        <span>
+                            Total Products
+                        </span>
 
-                        <td>9876543213</td>
+                        <strong>
+                            70
+                        </strong>
 
-                        <td>3</td>
+                    </div>
 
-                        <td>₹6,700</td>
+                </section>
 
-                        <td>Active</td>
 
-                        <td>
+            </div>
 
-                            <a href="customer-details.html">
-                                View
-                            </a>
-
-                        </td>
-
-                    </tr>
-
-
-
-                    <!-- Customer 5 -->
-
-                    <tr>
-
-                        <td>C005</td>
-
-                        <td>Arjun Mehta</td>
-
-                        <td>arjun@example.com</td>
-
-                        <td>9876543214</td>
-
-                        <td>1</td>
-
-                        <td>₹1,799</td>
-
-                        <td>Inactive</td>
-
-                        <td>
-
-                            <a href="customer-details.html">
-                                View
-                            </a>
-
-                        </td>
-
-                    </tr>
-
-
-
-                </tbody>
-
-            </table>
-
-        </section>
-
-
-        <br>
-
-
-
-        <!-- Customer Statistics -->
-
-        <section>
-
-            <h3>Customer Statistics</h3>
-
-            <ul>
-
-                <li>Total Customers: 540</li>
-
-                <li>Active Customers: 500</li>
-
-                <li>Inactive Customers: 40</li>
-
-                <li>New Customers This Month: 35</li>
-
-            </ul>
-
-        </section>
-
-
-        <br>
-
-
-
-        <!-- Navigation -->
-
-        <section>
-
-            <a href="dashboard.html">
-                Back to Dashboard
-            </a>
-
-        </section>
+        </div>
 
     </main>
 

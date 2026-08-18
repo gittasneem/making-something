@@ -1,13 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
 
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
     <title>Order Details - E-Commerce Store</title>
+
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
@@ -19,26 +25,38 @@
 
     <header>
 
-        <h1>E-Commerce Store</h1>
+        <div class="header-container">
+
+            <h1 class="logo">
+                E-Commerce Store
+            </h1>
 
 
-        <!-- Navigation -->
+            <nav>
 
-        <nav>
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
 
-            <a href="dashboard.html">Dashboard</a>
+                <a href="products.html">
+                    Products
+                </a>
 
-            <a href="products.html">Products</a>
+                <a href="orders.html">
+                    Orders
+                </a>
 
-            <a href="orders.html">Orders</a>
+                <a href="customers.html">
+                    Customers
+                </a>
 
-            <a href="customers.html">Customers</a>
+                <a href="settings.html">
+                    Settings
+                </a>
 
-            <a href="categories.html">Categories</a>
+            </nav>
 
-            <a href="settings.html">Settings</a>
-
-        </nav>
+        </div>
 
     </header>
 
@@ -48,318 +66,350 @@
 
     <main>
 
-        <h2>Order Details</h2>
+        <div class="dashboard-layout">
 
-        <p>View complete information about this order.</p>
 
+            <!-- Sidebar -->
 
-        <hr>
+            <aside class="sidebar">
 
+                <h2>
+                    Admin Panel
+                </h2>
 
-        <!-- Order Information -->
 
-        <section>
+                <ul>
 
-            <h3>Order Information</h3>
+                    <li>
+                        <a href="dashboard.html">
+                            Dashboard
+                        </a>
+                    </li>
 
-            <p>
-                <strong>Order ID:</strong> #1001
-            </p>
 
-            <p>
-                <strong>Order Date:</strong> 08 August 2026
-            </p>
+                    <li>
+                        <a href="products.html">
+                            Products
+                        </a>
+                    </li>
 
-            <p>
-                <strong>Order Status:</strong> Delivered
-            </p>
 
-            <p>
-                <strong>Payment Status:</strong> Paid
-            </p>
+                    <li>
+                        <a
+                            href="orders.html"
+                            class="active"
+                        >
+                            Orders
+                        </a>
+                    </li>
 
-        </section>
 
+                    <li>
+                        <a href="customers.html">
+                            Customers
+                        </a>
+                    </li>
 
-        <hr>
 
+                    <li>
+                        <a href="categories.html">
+                            Categories
+                        </a>
+                    </li>
 
-        <!-- Customer Information -->
 
-        <section>
+                    <li>
+                        <a href="reviews.html">
+                            Reviews
+                        </a>
+                    </li>
 
-            <h3>Customer Information</h3>
 
-            <p>
-                <strong>Name:</strong> Rahul Sharma
-            </p>
+                    <li>
+                        <a href="settings.html">
+                            Settings
+                        </a>
+                    </li>
 
-            <p>
-                <strong>Email:</strong> rahul@example.com
-            </p>
+                </ul>
 
-            <p>
-                <strong>Phone:</strong> 9876543210
-            </p>
+            </aside>
 
-        </section>
 
 
-        <hr>
+            <!-- Order Details Content -->
 
+            <div class="dashboard-content">
 
-        <!-- Shipping Address -->
 
-        <section>
+                <!-- Page Header -->
 
-            <h3>Shipping Address</h3>
+                <div class="page-header">
 
-            <address>
+                    <div>
 
-                Rahul Sharma<br>
+                        <h2>
+                            Order Details
+                        </h2>
 
-                25 MG Road<br>
+                        <p>
+                            View complete information about this order.
+                        </p>
 
-                Andheri West<br>
+                    </div>
 
-                Mumbai, Maharashtra<br>
 
-                400058<br>
+                    <a
+                        href="orders.html"
+                        class="btn btn-secondary"
+                    >
+                        ← Back to Orders
+                    </a>
 
-                India
+                </div>
 
-            </address>
 
-        </section>
 
+                <!-- Order Information Card -->
 
-        <hr>
+                <section class="order-details-card">
 
 
-        <!-- Ordered Products -->
+                    <div class="order-details-header">
 
-        <section>
+                        <div>
 
-            <h3>Ordered Products</h3>
+                            <h3>
+                                Order #1001
+                            </h3>
 
+                            <p>
+                                Placed on 08 August 2026
+                            </p>
 
-            <table border="1">
+                        </div>
 
-                <thead>
 
-                    <tr>
+                        <span class="product-status in-stock">
 
-                        <th>Product</th>
+                            Delivered
 
-                        <th>Price</th>
+                        </span>
 
-                        <th>Quantity</th>
+                    </div>
 
-                        <th>Total</th>
 
-                    </tr>
+                    <hr>
 
-                </thead>
 
+                    <!-- Customer and Shipping Information -->
 
-                <tbody>
+                    <div class="order-info-grid">
 
-                    <tr>
 
-                        <td>Wireless Headphones</td>
+                        <!-- Customer Information -->
 
-                        <td>₹2,499</td>
+                        <div class="order-info">
 
-                        <td>1</td>
+                            <h4>
+                                Customer Information
+                            </h4>
 
-                        <td>₹2,499</td>
+                            <p>
+                                <strong>Name:</strong>
+                                Rahul Sharma
+                            </p>
 
-                    </tr>
+                            <p>
+                                <strong>Email:</strong>
+                                rahul@example.com
+                            </p>
 
+                            <p>
+                                <strong>Phone:</strong>
+                                +91 9876543210
+                            </p>
 
-                    <tr>
+                        </div>
 
-                        <td>Bluetooth Speaker</td>
 
-                        <td>₹1,799</td>
 
-                        <td>1</td>
+                        <!-- Shipping Address -->
 
-                        <td>₹1,799</td>
+                        <div class="order-info">
 
-                    </tr>
+                            <h4>
+                                Shipping Address
+                            </h4>
 
-                </tbody>
+                            <p>
+                                Rahul Sharma
+                            </p>
 
-            </table>
+                            <p>
+                                123 MG Road
+                            </p>
 
-        </section>
+                            <p>
+                                Mumbai, Maharashtra - 400001
+                            </p>
 
+                            <p>
+                                India
+                            </p>
 
-        <hr>
+                        </div>
 
 
-        <!-- Price Summary -->
+                    </div>
 
-        <section>
 
-            <h3>Price Summary</h3>
+                </section>
 
 
-            <table border="1">
 
-                <tbody>
+                <!-- Ordered Products -->
 
-                    <tr>
+                <section class="order-products">
 
-                        <th>Subtotal</th>
 
-                        <td>₹4,298</td>
+                    <h3>
+                        Ordered Products
+                    </h3>
 
-                    </tr>
 
+                    <div class="table-container">
 
-                    <tr>
 
-                        <th>Discount</th>
+                        <table class="orders-table">
 
-                        <td>₹300</td>
 
-                    </tr>
+                            <thead>
 
+                                <tr>
 
-                    <tr>
+                                    <th>
+                                        Product
+                                    </th>
 
-                        <th>Shipping</th>
+                                    <th>
+                                        Price
+                                    </th>
 
-                        <td>₹100</td>
+                                    <th>
+                                        Quantity
+                                    </th>
 
-                    </tr>
+                                    <th>
+                                        Total
+                                    </th>
 
+                                </tr>
 
-                    <tr>
+                            </thead>
 
-                        <th>Tax</th>
 
-                        <td>₹738</td>
+                            <tbody>
 
-                    </tr>
 
+                                <tr>
 
-                    <tr>
+                                    <td>
 
-                        <th>Grand Total</th>
+                                        <div class="order-product">
 
-                        <td>₹4,836</td>
+                                            <img
+                                                src="images/headphones.jpg"
+                                                alt="Wireless Headphones"
+                                            >
 
-                    </tr>
+                                            <span>
+                                                Wireless Headphones
+                                            </span>
 
-                </tbody>
+                                        </div>
 
-            </table>
+                                    </td>
 
-        </section>
 
+                                    <td>
+                                        ₹2,499
+                                    </td>
 
-        <hr>
 
+                                    <td>
+                                        1
+                                    </td>
 
-        <!-- Payment Information -->
 
-        <section>
+                                    <td>
+                                        ₹2,499
+                                    </td>
 
-            <h3>Payment Information</h3>
+                                </tr>
 
-            <p>
-                <strong>Payment Method:</strong>
-                Credit Card
-            </p>
 
-            <p>
-                <strong>Payment ID:</strong>
-                PAY1001
-            </p>
+                            </tbody>
 
-            <p>
-                <strong>Payment Status:</strong>
-                Paid
-            </p>
+                        </table>
 
-        </section>
+                    </div>
 
 
-        <hr>
 
+                    <!-- Order Total -->
 
-        <!-- Order Status -->
+                    <div class="order-total">
 
-        <section>
 
-            <h3>Update Order Status</h3>
+                        <div>
 
+                            <span>
+                                Subtotal
+                            </span>
 
-            <form>
+                            <strong>
+                                ₹2,499
+                            </strong>
 
-                <label for="order-status">
-                    Order Status:
-                </label>
+                        </div>
 
 
-                <select
-                    id="order-status"
-                    name="order-status"
-                >
+                        <div>
 
-                    <option value="pending">
-                        Pending
-                    </option>
+                            <span>
+                                Shipping
+                            </span>
 
-                    <option value="processing">
-                        Processing
-                    </option>
+                            <strong>
+                                ₹100
+                            </strong>
 
-                    <option value="shipped">
-                        Shipped
-                    </option>
+                        </div>
 
-                    <option value="delivered" selected>
-                        Delivered
-                    </option>
 
-                    <option value="cancelled">
-                        Cancelled
-                    </option>
+                        <div class="grand-total">
 
-                </select>
+                            <span>
+                                Total
+                            </span>
 
+                            <strong>
+                                ₹2,599
+                            </strong>
 
-                <button type="submit">
-                    Update Status
-                </button>
+                        </div>
 
-            </form>
 
-        </section>
+                    </div>
 
 
-        <br>
+                </section>
 
 
-        <!-- Navigation Buttons -->
+            </div>
 
-        <section>
-
-            <a href="orders.html">
-                Back to Orders
-            </a>
-
-            &nbsp;&nbsp;
-
-            <a href="dashboard.html">
-                Back to Dashboard
-            </a>
-
-        </section>
+        </div>
 
     </main>
 

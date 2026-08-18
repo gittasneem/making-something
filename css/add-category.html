@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Add Category - E-Commerce Store</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="header-container">
+
+            <h1 class="logo">
+                E-Commerce Store
+            </h1>
+
+
+            <nav>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="orders.html">
+                    Orders
+                </a>
+
+                <a href="customers.html">
+                    Customers
+                </a>
+
+                <a href="settings.html">
+                    Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <div class="dashboard-layout">
+
+
+            <!-- Sidebar -->
+
+            <aside class="sidebar">
+
+                <h2>
+                    Admin Panel
+                </h2>
+
+
+                <ul>
+
+                    <li>
+                        <a href="dashboard.html">
+                            Dashboard
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a href="products.html">
+                            Products
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a href="orders.html">
+                            Orders
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a href="customers.html">
+                            Customers
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a
+                            href="categories.html"
+                            class="active"
+                        >
+                            Categories
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a href="reviews.html">
+                            Reviews
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a href="settings.html">
+                            Settings
+                        </a>
+                    </li>
+
+                </ul>
+
+            </aside>
+
+
+
+            <!-- Add Category Content -->
+
+            <div class="dashboard-content">
+
+
+                <!-- Page Header -->
+
+                <div class="page-header">
+
+                    <div>
+
+                        <h2>
+                            Add Category
+                        </h2>
+
+                        <p>
+                            Create a new product category.
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="categories.html"
+                        class="btn btn-secondary"
+                    >
+                        ← Back to Categories
+                    </a>
+
+                </div>
+
+
+
+                <!-- Add Category Form -->
+
+                <form class="product-form">
+
+
+                    <!-- Category Name -->
+
+                    <div class="form-group">
+
+                        <label for="category-name">
+                            Category Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="category-name"
+                            name="category-name"
+                            placeholder="Enter category name"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- Category Description -->
+
+                    <div class="form-group">
+
+                        <label for="category-description">
+                            Category Description
+                        </label>
+
+                        <textarea
+                            id="category-description"
+                            name="category-description"
+                            placeholder="Enter category description"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+
+                    <!-- Category Image -->
+
+                    <div class="form-group">
+
+                        <label for="category-image">
+                            Category Image
+                        </label>
+
+                        <input
+                            type="file"
+                            id="category-image"
+                            name="category-image"
+                            accept="image/*"
+                        >
+
+                    </div>
+
+
+
+                    <!-- Form Buttons -->
+
+                    <div class="form-actions">
+
+                        <a
+                            href="categories.html"
+                            class="btn btn-secondary"
+                        >
+                            Cancel
+                        </a>
+
+
+                        <button
+                            type="submit"
+                            class="btn"
+                        >
+                            Add Category
+                        </button>
+
+                    </div>
+
+
+                </form>
+
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 E-Commerce Store. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
