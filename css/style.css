@@ -1957,3 +1957,484 @@ footer {
     }
 
 }
+
+/* ========================================
+   REVIEWS PAGE
+======================================== */
+
+
+/* Review Summary */
+
+.review-summary {
+    display: flex;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.review-summary-card {
+    flex: 1;
+
+    background-color: white;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+.review-summary-card span {
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+.review-summary-card strong {
+    color: #1e293b;
+
+    font-size: 26px;
+}
+
+
+/* Review Controls */
+
+.review-controls {
+    display: flex;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.review-controls .search-input {
+    flex: 1;
+}
+
+
+/* Reviews Section */
+
+.reviews-section {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* Review Card */
+
+.review-card {
+    background-color: white;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Review Header */
+
+.review-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 15px;
+}
+
+
+.review-header h3 {
+    margin: 0 0 5px 0;
+
+    color: #1e293b;
+}
+
+
+.review-header p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+/* Rating */
+
+.review-rating {
+    font-size: 20px;
+
+    color: #f59e0b;
+}
+
+
+/* Review Text */
+
+.review-text {
+    color: #475569;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* Review Footer */
+
+.review-footer {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #e2e8f0;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+.review-footer div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* ========================================
+   RESPONSIVE REVIEWS PAGE
+======================================== */
+
+@media (max-width: 700px) {
+
+    .review-summary {
+        flex-direction: column;
+    }
+
+
+    .review-controls {
+        flex-direction: column;
+    }
+
+
+    .review-header {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    .review-footer {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+}
+/* ========================================
+   CUSTOMERS PAGE
+======================================== */
+
+
+/* Customers Section */
+
+.customers-section {
+    background-color: white;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Customers Table */
+
+.customers-table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+
+.customers-table th,
+.customers-table td {
+    padding: 15px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+.customers-table th {
+    background-color: #f8fafc;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.customers-table td {
+    color: #334155;
+}
+
+
+.customers-table tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Customer Name */
+
+.customer-name {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+/* Small Customer Avatar */
+
+.customer-avatar-small {
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 50%;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    flex-shrink: 0;
+}
+
+
+/* Customer Summary */
+
+.customer-summary {
+    display: flex;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.customer-summary-card {
+    flex: 1;
+
+    background-color: white;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+.customer-summary-card span {
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+.customer-summary-card strong {
+    color: #1e293b;
+
+    font-size: 26px;
+}
+
+
+/* Customer Status */
+
+.customer-status {
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+.customer-status.active {
+    background-color: #dcfce7;
+
+    color: #166534;
+}
+
+
+.customer-status.inactive {
+    background-color: #fee2e2;
+
+    color: #991b1b;
+}
+
+
+/* ========================================
+   RESPONSIVE CUSTOMERS PAGE
+======================================== */
+
+@media (max-width: 700px) {
+
+    .customer-summary {
+        flex-direction: column;
+    }
+
+
+    .customers-table {
+        min-width: 800px;
+    }
+
+}
+/* ========================================
+   SETTINGS PAGE
+======================================== */
+
+.settings-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+
+/* Settings Card */
+
+.settings-card {
+    background-color: white;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+
+.settings-card h3 {
+    margin-top: 0;
+
+    margin-bottom: 20px;
+
+    color: #1e293b;
+}
+
+
+/* Two Column Settings */
+
+.settings-grid {
+    display: flex;
+
+    gap: 20px;
+}
+
+
+.settings-grid .form-group {
+    flex: 1;
+}
+
+
+/* Checkbox */
+
+.checkbox-group {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 10px;
+}
+
+
+.checkbox-group input {
+    width: auto;
+}
+
+
+.checkbox-group label {
+    margin: 0;
+
+    cursor: pointer;
+}
+
+
+/* ========================================
+   RESPONSIVE SETTINGS PAGE
+======================================== */
+
+@media (max-width: 700px) {
+
+    .settings-grid {
+        flex-direction: column;
+    }
+
+}
